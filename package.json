@@ -1,0 +1,20 @@
+{
+  "name": "geo-spatial-search-api",
+  "version": "1.0.0",
+  "description": "High-performance geo-spatial search API for property listings using OpenSearch and PostGIS",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js"
+  },
+  "keywords": ["geospatial", "opensearch", "postgis", "property-search"],
+  "license": "MIT",
+  "dependencies": {
+    "@opensearch-project/opensearch": "^2.7.0",
+    "express": "^4.18.2",
+    "pg": "^8.12.0",
+    "dotenv": "^16.3.1",
+    "morgan": "^1.10.0",
+    "cors": "^2.8.5"
+  }
+}
